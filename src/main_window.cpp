@@ -67,6 +67,13 @@ void MainWindow::setup_dock_widgets()
     auto* smoothing_slider = new QSlider(Qt::Horizontal);
     smoothing_slider->setRange(0, 100);
     smoothing_slider->setValue(0);
+    connect(smoothing_slider, &QSlider::valueChanged,
+        this, [this](int value)
+        {
+            double tau = (value / 100.0) * 0.05;
+
+            m_viewport->apply_smoothing(tau);
+        });
 
     auto* deformation_label = new QLabel("Deformation");
     auto* deformation_slider = new QSlider(Qt::Horizontal);

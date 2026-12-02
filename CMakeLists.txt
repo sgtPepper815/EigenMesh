@@ -16,13 +16,17 @@ find_package(Qt6 REQUIRED COMPONENTS
 
 add_executable(EigenMesh
      src/main.cpp
-     "src/viewport.h" 
-     "src/viewport.cpp" 
-     "src/main_window.h" 
-     "src/main_window.cpp" 
-     "src/geometry/mesh.h" 
-     "src/geometry/mesh.cpp" 
- "src/geometry/mesh_creator.h" "src/geometry/mesh_creator.cpp")
+     "src/viewport.h"
+     "src/viewport.cpp"
+     "src/main_window.h"
+     "src/main_window.cpp"
+     "src/geometry/mesh.h"
+     "src/geometry/mesh.cpp"
+     "src/geometry/mesh_creator.h"
+     "src/geometry/mesh_creator.cpp"
+     "src/spectral/mesh_operators.h"
+     "src/spectral/mesh_operators.cpp"
+ "src/geometry/mesh_processing.h" "src/geometry/mesh_processing.cpp")
 
 target_link_libraries(EigenMesh PRIVATE
     Qt6::Widgets

@@ -1,5 +1,7 @@
 #include "viewport.h"
 #include "geometry/mesh_creator.h"
+#include "geometry/mesh_processing.h"
+#include "spectral/mesh_operators.h"
 
 namespace
 {
@@ -48,11 +50,10 @@ namespace
     )";
 }
 
-Viewport::Viewport(QWidget* parent) 
-    : QOpenGLWidget(parent), m_mesh(MeshCreator::create_sphere(1.0, 10, 14))
-
-{
-}
+Viewport::Viewport(QWidget* parent)
+    : QOpenGLWidget(parent),
+    m_original_mesh(MeshCreator::create_sphere(1.0, 10, 14)),
+    m_mesh(m_original_mesh) {}
 
 Viewport::~Viewport()
 {
@@ -183,6 +184,23 @@ void Viewport::resizeGL(int width, int height)
         0.1f,
         100.0f
     );
+}
+
+void Viewport::apply_smoothing(double tau)
+{
+    m_mesh = MeshProcessing::laplacian_smoothing(
+        m_original_mesh, tau);
+
+    if (!isValid())
+        return;
+
+    makeCurrent();
+
+    upload_mesh();
+
+    doneCurrent();
+
+    update();
 }
 
 void Viewport::upload_mesh()

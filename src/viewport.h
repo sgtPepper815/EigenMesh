@@ -11,6 +11,8 @@ public:
     explicit Viewport(QWidget* parent = nullptr);
     ~Viewport() override;
 
+    void apply_smoothing(double tau);
+
 protected:
     void initializeGL() override;
     void paintGL() override;
@@ -24,9 +26,11 @@ private:
     GLint m_mvp_location = -1;
     QMatrix4x4 m_projection;
 
+    Mesh m_original_mesh;
     Mesh m_mesh;
     GLsizei m_index_count = 0;
     void upload_mesh();
 
     GLint m_model_location = -1;
+
 };
