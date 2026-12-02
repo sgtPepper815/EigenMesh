@@ -1,0 +1,94 @@
+
+QWidget {
+    background-color: #202124;
+    color: #e4e4e7;
+    font-family: "Segoe UI";
+    font-size: 13px;
+}
+
+QMainWindow {
+    background-color: #18191c;
+}
+
+QMenuBar {
+    background-color: #25262a;
+    padding: 4px;
+}
+
+QMenuBar::item {
+    padding: 6px 12px;
+    background: transparent;
+}
+
+QMenuBar::item:selected {
+    background-color: #383a40;
+    border-radius: 4px;
+}
+
+QMenu {
+    background-color: #25262a;
+    border: 1px solid #404249;
+}
+
+QMenu::item {
+    padding: 7px 24px;
+}
+
+QMenu::item:selected {
+    background-color: #3b506b;
+}
+
+QDockWidget {
+    border: 1px solid #34363c;
+}
+
+QDockWidget::title {
+    background-color: #2b2d31;
+    padding: 10px;
+    text-align: left;
+}
+
+QPushButton {
+    background-color: #303238;
+    border: 1px solid #45474e;
+    border-radius: 5px;
+    padding: 8px 14px;
+}
+
+QPushButton:hover {
+    background-color: #40434b;
+}
+
+QPushButton:pressed {
+    background-color: #4a76ad;
+}
+
+QSpinBox {
+    background-color: #18191c;
+    border: 1px solid #404249;
+    border-radius: 4px;
+    padding: 6px;
+}
+
+QSlider::groove:horizontal {
+    height: 4px;
+    background: #45474e;
+    border-radius: 2px;
+}
+
+QSlider::handle:horizontal {
+    background: #6296d4;
+    width: 14px;
+    margin: -5px 0;
+    border-radius: 7px;
+}
+
+QSlider::sub-page:horizontal {
+    background: #6296d4;
+    border-radius: 2px;
+}
+
+QStatusBar {
+    background-color: #25262a;
+    color: #9699a1;
+}
