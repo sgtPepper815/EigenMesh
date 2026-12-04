@@ -52,7 +52,7 @@ namespace
 
 Viewport::Viewport(QWidget* parent)
     : QOpenGLWidget(parent),
-    m_original_mesh(MeshCreator::create_sphere(1.0, 10, 14)),
+    m_original_mesh(MeshProcessing::add_noise(MeshCreator::create_sphere(1.0, 10, 14), 0.15)),
     m_mesh(m_original_mesh) {}
 
 Viewport::~Viewport()

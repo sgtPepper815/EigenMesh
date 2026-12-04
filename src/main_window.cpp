@@ -70,7 +70,7 @@ void MainWindow::setup_dock_widgets()
     connect(smoothing_slider, &QSlider::valueChanged,
         this, [this](int value)
         {
-            double tau = (value / 100.0) * 0.05;
+            double tau = (value / 100.0) * 0.15;
 
             m_viewport->apply_smoothing(tau);
         });
