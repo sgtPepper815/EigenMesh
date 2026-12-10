@@ -1,7 +1,40 @@
-<<<<<<< HEAD
 # EigenMesh
 
-![Screenshot](snapshot.jpg)
+![Preview](snapshot.jpg)
+
+A C++ application for interactive 3D mesh editing and spectral geometry processing, exploring the intersection of linear algebra, functional analysis, discrete differential geometry, and computer graphics.
+
+## Features
+
+- Interactive 3D mesh visualization
+- Discrete graph Laplacian construction
+- Laplacian mesh smoothing
+- Geometric noise generation and reduction
+- Interactive parameter controls
+
+## Planned Features
+
+- Laplacian eigenvalue and eigenvector computation
+- Eigenfunction visualization
+- Spectral mesh decomposition and filtering
+- Frequency-domain mesh deformation
+- Discrete Laplace–Beltrami operator
+- Mesh import and export
+
+## Tech Stack
+
+- **C++20** — Core implementation
+- **OpenGL 4.1** — Real-time rendering
+- **GLSL** — Shader programming
+- **Qt 6** — Graphical user interface
+- **Eigen** — Linear algebra and numerical computations
+- **CMake** — Build system
+
+## Project Motivation
+
+EigenMesh is a personal research and learning project focused on understanding and implementing the mathematical foundations of spectral geometry processing from scratch.
+
+The goal is to bridge abstract mathematical theory and practical computer graphics through independent algorithm development and interactive visualization.
 
 ## Requirements
 
@@ -58,56 +91,4 @@ cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ```
 
-If Qt is not found automatically, add `-DCMAKE_PREFIX_PATH=/path/to/Qt/6.x/<platform>`.
-
-## Running
-
-The application loads `resources/styles/dark.qss` relative to the working directory,
-so run it from the build directory (the resources are copied there during the build).
-
-On Windows the Qt DLLs must be found: either add the `bin` directory of your Qt
-installation to the `PATH`, or run `windeployqt` on the generated `EigenMesh.exe`.
-=======
-
-![Preview](snapshot.jpg)
-
-# EigenMesh
-
-A C++ application for interactive 3D mesh editing and spectral geometry processing, exploring the intersection of linear algebra, functional analysis, discrete differential geometry, and computer graphics.
-
-## Features
-
-- Interactive 3D mesh visualization
-- Discrete graph Laplacian construction
-- Laplacian mesh smoothing
-- Geometric noise generation and reduction
-- Interactive parameter controls
-
-## Planned Features
-
-- Laplacian eigenvalue and eigenvector computation
-- Eigenfunction visualization
-- Spectral mesh decomposition and filtering
-- Frequency-domain mesh deformation
-- Discrete Laplace–Beltrami operator
-- Mesh import and export
-
-## Tech Stack
-
-- **C++20** — Core implementation
-- **OpenGL 4.1** — Real-time rendering
-- **GLSL** — Shader programming
-- **Qt 6** — Graphical user interface
-- **Eigen** — Linear algebra and numerical computations
-- **CMake** — Build system
-
-## Project Motivation
-
-EigenMesh is a personal research and learning project focused on understanding and implementing the mathematical foundations of spectral geometry processing from scratch.
-
-The goal is to bridge abstract mathematical theory and practical computer graphics through independent algorithm development and interactive visualization.
-
-## Status
-
-🚧 Currently under active development.
->>>>>>> b1c440bbe63778b91cbf868fb1d1e96032d51816
+If Qt is not found automatically, add `-DCMAKE_PREFIX_PATH=/path/to/Qt/6.x/

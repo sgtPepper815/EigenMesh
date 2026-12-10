@@ -3,6 +3,7 @@
 #include <cmath>
 #include <numbers>
 #include <stdexcept>
+#include <cassert>
 
 Mesh MeshCreator::create_cube()
 {
